@@ -1,0 +1,25 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;                     /* full screen */
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;      /* or flex-end for drawer */
+  align-items: center;
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.custom-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  background: white;
+  border: 1px solid #000;
+  border-radius: 12px;
+  height: calc( 100% - 80px );
+  width: 90%;
+  max-width: 400px;
+  padding: 16px;
+  overflow-y: auto;
+}
