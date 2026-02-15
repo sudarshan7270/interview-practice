@@ -1,5 +1,7 @@
 .App {
   text-align: center;
+  width: 100%;
+  /* height: 100vh; */
 }
 
 .App-logo {
@@ -27,6 +29,9 @@
 .App-link {
   color: #61dafb;
 }
+p{
+  margin-block: 4px;
+}
 
 @keyframes App-logo-spin {
   from {
@@ -35,4 +40,14 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+.light-theme{
+ background-color: #fff;
+ color: #000;
+  
+}
+.dark-theme{
+  background:#000;
+  color: #fff;
 }
